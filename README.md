@@ -1,7 +1,7 @@
-# SQLBolt
-Desarrollo de ejercicos en SQL propuestos en SQLBolt.com
+# SQLBolt Exercises
 
-Todos los desarrollos estan hechos por mi. 
-Todas los enlaces de las actividades estan adjuntos en cada archivo.
-Puedes visitar cada enlace en SQLBolt, copiar el codigo en cada ejercicio para 
-ver las soluciones
+Resolución de los ejercicios propuestos en SQLBolt.com.
+Cubre todos los niveles: desde SELECT básico hasta JOINs complejos y subconsultas.
+
+## Stack
+SQL
